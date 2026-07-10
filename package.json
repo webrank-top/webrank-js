@@ -1,0 +1,16 @@
+{
+  "name": "webrank",
+  "version": "3.0.0",
+  "description": "Open domain popularity + authority rank — a free Tranco alternative (webrank + pagerank).",
+  "type": "module",
+  "main": "webrank.js",
+  "types": "webrank.d.ts",
+  "exports": { ".": { "types": "./webrank.d.ts", "default": "./webrank.js" } },
+  "engines": { "node": ">=18" },
+  "license": "BSD-3-Clause",
+  "author": "webrank.top <peter@webrank.top> (https://webrank.top)",
+  "homepage": "https://webrank.top",
+  "repository": { "type": "git", "url": "git+https://github.com/webrank-top/webrank-js.git" },
+  "keywords": ["domain", "rank", "popularity", "pagerank", "tranco", "seo", "authority"],
+  "files": ["webrank.js", "webrank.d.ts", "README.md", "LICENSE"]
+}
