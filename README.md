@@ -10,12 +10,12 @@ Two numbers per domain:
 
 ## Install
 ```bash
-npm i webrank
+npm i @webrank/webrank
 ```
 
 ## Use
 ```js
-import webrank from "webrank";
+import webrank from "@webrank/webrank";
 
 await webrank.rank("google.com");
 // { domain: 'google.com', webrank: 1, webrank_score: 10, pagerank: 10,

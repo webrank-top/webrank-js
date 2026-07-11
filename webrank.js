@@ -5,7 +5,7 @@
  * Deno, Bun, workers). Two numbers per domain: `webrank` (popularity rank,
  * 1 = most popular) and `pagerank` (0-10 link authority).
  *
- *   import webrank from "webrank";
+ *   import webrank from "@webrank/webrank";
  *   await webrank.rank("google.com");
  *   // { domain: 'google.com', webrank: 1, webrank_score: 10, pagerank: 10, ... }
  *   await webrank.top(100);                    // the leaderboard

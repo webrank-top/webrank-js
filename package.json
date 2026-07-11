@@ -1,5 +1,5 @@
 {
-  "name": "webrank",
+  "name": "@webrank/webrank",
   "version": "3.0.0",
   "description": "Open domain popularity + authority rank — a free Tranco alternative (webrank + pagerank).",
   "type": "module",
